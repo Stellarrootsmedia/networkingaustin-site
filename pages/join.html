@@ -1,0 +1,134 @@
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Join</nav>
+    <span class="eyebrow">Membership application</span>
+    <h1>Join Networking Austin</h1>
+    <p class="lede">Welcome to Austin's relationship-first networking group, meeting since 1988. Apply online in about five minutes. No printing, scanning, or writing card numbers on paper.</p>
+    <div class="btn-row no-print" style="margin-top:20px"><button class="btn btn-ghost btn-sm" type="button" data-print>Print this application</button></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap form-shell">
+    <aside class="no-print">
+      <h2 style="font-size:clamp(1.5rem,2.4vw,1.9rem)">How it works</h2>
+      <ul class="aside-list">
+        <li><span class="ico">{{icon:people}}</span><div><b>1. Tell us about you and your business</b><span>The same details as the paper application, just quicker.</span></div></li>
+        <li><span class="ico">{{icon:flag}}</span><div><b>2. Review &amp; sign the agreement</b><span>Expectations, code of ethics and membership terms. You sign by typing your name.</span></div></li>
+        <li><span class="ico">{{icon:lock}}</span><div><b>3. Pay securely with Stripe</b><span>Initiation and monthly dues are shown at checkout. We never see your card number.</span></div></li>
+      </ul>
+      <div class="secure">{{icon:lock}}<span>Haven't visited yet? We recommend coming as a guest first. <a href="/be-a-guest/">Be our guest →</a></span></div>
+    </aside>
+
+    <div>
+      <form class="form-card" data-na-form="apply" novalidate>
+        <ol class="steps" aria-label="Application steps"><li class="on">You</li><li>Business</li><li>Agreement</li><li>Review</li></ol>
+        <input type="hidden" name="Application_ID">
+
+        <fieldset class="step on" style="border:0;padding:0;margin:0">
+          <h2>About you</h2>
+          <div class="fields">
+            <div class="field"><label for="a-first">First name</label><input id="a-first" name="First_name" autocomplete="given-name" required data-review="First name"><span class="err"></span></div>
+            <div class="field"><label for="a-last">Last name</label><input id="a-last" name="Last_name" autocomplete="family-name" required data-review="Last name"><span class="err"></span></div>
+            <div class="field"><label for="a-email">Email</label><input id="a-email" name="email" type="email" autocomplete="email" required data-review="Email"><span class="err"></span></div>
+            <div class="field"><label for="a-phone">Mobile phone</label><input id="a-phone" name="Mobile_phone" type="tel" autocomplete="tel" required data-review="Mobile"><span class="err"></span></div>
+            <div class="field full"><label for="a-home">Home address</label><input id="a-home" name="Home_address" autocomplete="street-address" required data-review="Home address" placeholder="Street, city, state, ZIP"><span class="err"></span></div>
+            <div class="field"><label for="a-austin">How long have you lived/worked in the Austin area?</label><input id="a-austin" name="Years_in_Austin" required data-review="Years in Austin" placeholder="e.g. 8 years"><span class="err"></span></div>
+            <div class="field"><label for="a-ref">Who invited you? <span class="opt">(optional)</span></label><input id="a-ref" name="Referred_by" data-review="Invited by"><span class="err"></span></div>
+          </div>
+          <div class="form-foot"><small>Step 1 of 4</small><button class="btn btn-primary" type="button" data-next>Next: your business →</button></div>
+        </fieldset>
+
+        <fieldset class="step" style="border:0;padding:0;margin:0">
+          <h2>Your business</h2>
+          <div class="fields">
+            <div class="field"><label for="a-biz">Business name</label><input id="a-biz" name="Business_name" autocomplete="organization" required data-review="Business"><span class="err"></span></div>
+            <div class="field"><label for="a-title">Your title</label><input id="a-title" name="Business_title" autocomplete="organization-title" required data-review="Title"><span class="err"></span></div>
+            <div class="field full"><label for="a-baddr">Business address</label><input id="a-baddr" name="Business_address" required data-review="Business address"><span class="err"></span></div>
+            <div class="field full"><label for="a-web">Website <span class="opt">(optional)</span></label><input id="a-web" name="Website" type="url" inputmode="url" placeholder="https://" data-review="Website"><span class="err"></span></div>
+            <div class="field full"><label for="a-svc">Products / services</label><textarea id="a-svc" name="Products_services" required maxlength="800" data-review="Products/services" placeholder="What you sell, and who your ideal client is"></textarea><span class="err"></span></div>
+            <div class="field"><label for="a-yrs">Years in this business/profession</label><input id="a-yrs" name="Years_in_profession" required data-review="Years in profession"><span class="err"></span></div>
+            <div class="field"><label for="a-co">Years with your present company</label><input id="a-co" name="Years_with_company" required data-review="Years with company"><span class="err"></span></div>
+          </div>
+          <div class="form-foot"><button class="btn btn-ghost" type="button" data-back>← Back</button><button class="btn btn-primary" type="button" data-next>Next: agreement →</button></div>
+        </fieldset>
+
+        <fieldset class="step" style="border:0;padding:0;margin:0">
+          <h2>Membership agreement</h2>
+          <p style="color:var(--ink-2)">Please read the full agreement. It's the same one every member signs.</p>
+          <div class="terms" tabindex="0" aria-label="Membership agreement text">
+            <h4>Membership term</h4>
+            <p>Membership is annual (12 months) and may be canceled by written notice from Networking Austin. Membership automatically renews unless Networking Austin is notified in writing at least thirty (30) days before the renewal date (each anniversary of acceptance by Networking Austin).</p>
+            <h4>Agreement terms</h4>
+            <p>By executing this Agreement, Applicant agrees to comply with all policies, provisions and requirements of Networking Austin, including the Expectations, Code of Ethics, Rules of Participation, and Provisions for Disputes Between Members below. Failure to comply may result in rescission of membership by Networking Austin.</p>
+            <h4>Expectations</h4>
+            <ul>
+              <li>Attend regularly. If a member's attendance over any three-month period falls below 70%, Networking Austin may, at its sole discretion, terminate the membership. A member who is unable to attend may send a substitute.</li>
+              <li>Look to the group to satisfy business needs.</li>
+              <li>Invite guests and potential members regularly to visit the group.</li>
+              <li>Listen actively to group leaders, members and guests when they speak.</li>
+              <li>Learn about each member and guest, their business, and business needs.</li>
+              <li>Get to know a different member a little better at every meeting.</li>
+              <li>Greet guests at every meeting. Make them feel welcome. Learn about them.</li>
+              <li>Initiate one-on-one meetings with members outside of group meetings to get better acquainted.</li>
+              <li>Use knowledge of others to generate opportunities to contribute to their success.</li>
+              <li>Educate others about yourself and your business.</li>
+              <li>Make brief introductions (30–60 seconds) at each regular meeting when asked, and a featured presentation (10–15 minutes) periodically when asked.</li>
+            </ul>
+            <h4>Code of ethics</h4>
+            <ul>
+              <li>Always be truthful with members, guests, and their referrals.</li>
+              <li>Actively promote goodwill, referrals, and helpfulness at every opportunity.</li>
+              <li>When provided with an opportunity to serve a member or referral, perform at the highest standards of quality, fairness, integrity and customer service.</li>
+              <li>Take responsibility for your actions.</li>
+              <li>Follow ethical standards for your profession.</li>
+            </ul>
+            <h4>Dues</h4>
+            <p>Dues shall be paid annually in advance or automatically on the first day of each month by scheduled debit or credit card charge. If an automatic payment is declined or returned for any reason, a charge of $20.00 will be assessed. Late payments will be assessed a finance charge of 1.5% per month or the highest amount allowed by law, prorated daily, until payment is received. Networking Austin may change the dues amount at any time with thirty (30) days' notice to members. No partial or adjusted dues will be collected or refunded for any reason except in the case of an accounting error on the part of Networking Austin. All dues are collected in total monthly amounts and never prorated.</p>
+            <p>Networking Austin may use Member photographs and information on the company website, and for advertising and promoting Networking Austin in general.</p>
+            <h4>Disputes between members</h4>
+            <p>If a dispute arises between members resulting from any transaction or member referral, or for any other reason, those Members shall work cooperatively and in good faith to resolve it amicably and expeditiously. Networking Austin shall not mediate or otherwise be involved in such dispute. Applicant agrees not to hold Networking Austin liable for the acts or omissions of any of its members, guests, or their products, services, or consequences resulting therefrom. Applicant is solely responsible for determining the value of any goods or services, as well as the credentials of other members or guests for purposes of referring them to third parties.</p>
+            <h4>General</h4>
+            <p>This Membership Agreement, when signed by the Applicant and accepted by Networking Austin, constitutes a binding contract between Networking Austin (113 Oak Bluff Cove, Lakeway, Texas 78738) and the individual executing this Agreement. Membership rights, privileges and obligations commence upon acceptance by Networking Austin. Networking Austin shall coordinate and facilitate meetings for members for the purpose of benefitting all members. No warranties are given or implied. In the event membership is canceled by Networking Austin, member is obligated to pay all dues through the effective date of termination. This agreement sets forth the entire understanding of the parties; any modifications must be in writing and signed by both parties.</p>
+            <h4>Payment authorization</h4>
+            <p>I certify that I am authorized to use the payment method I provide at checkout, and I authorize Networking Austin (or McCullick Investments, Inc., or CEO Network) to charge it, through Stripe, for payments as described in this agreement. This authorization remains in effect until Networking Austin receives written notification otherwise from me per the terms of this agreement.</p>
+          </div>
+          <div style="display:grid;gap:14px;margin-top:22px">
+            <div class="field"><label class="check"><input type="checkbox" name="Agrees_to_terms" required> I have read and agree to the Membership Agreement, Expectations and Code of Ethics.</label><span class="err"></span></div>
+            <div class="field"><label class="check"><input type="checkbox" name="Agrees_to_auto_renewal" required> I understand membership is annual and renews automatically unless I give 30 days' written notice.</label><span class="err"></span></div>
+            <div class="field"><label class="check"><input type="checkbox" name="Authorizes_payment" required> I authorize recurring charges for initiation, monthly dues and annual renewal as described above.</label><span class="err"></span></div>
+          </div>
+          <div class="fields" style="margin-top:20px">
+            <div class="field"><label for="a-sig">Signature: type your full legal name</label><input id="a-sig" class="sig" name="Signature" required autocomplete="name" data-review="Signed by"><span class="err"></span></div>
+            <div class="field"><label for="a-date">Date</label><input id="a-date" name="Date_signed" readonly data-review="Date signed"><span class="err"></span></div>
+          </div>
+          <div class="form-foot"><button class="btn btn-ghost" type="button" data-back>← Back</button><button class="btn btn-primary" type="button" data-next>Review application →</button></div>
+        </fieldset>
+
+        <fieldset class="step" style="border:0;padding:0;margin:0">
+          <h2>Review &amp; submit</h2>
+          <dl class="review" id="review"></dl>
+          <p style="margin-top:12px;font-size:.92rem"><button type="button" class="btn btn-ghost btn-sm" data-goto="0">Edit details</button></p>
+          <div class="secure">{{icon:lock}}<span>Next you'll pay the initiation fee and set up monthly dues on Stripe's secure checkout. Your card details go only to Stripe.</span></div>
+          <div class="hp" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off"></div>
+          <div class="form-foot"><button class="btn btn-ghost" type="button" data-back>← Back</button><button class="btn btn-primary" type="submit" data-pay-label>Submit &amp; continue to payment →</button></div>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </fieldset>
+      </form>
+
+      <div class="form-card success" id="apply-done" tabindex="-1" hidden>
+        <div class="tick">{{icon:check}}</div>
+        <h2>Application received</h2>
+        <p>Thank you! Jim will review your application and send your secure Stripe payment link to finish joining. Your reference number is <strong data-app-id></strong>.</p>
+        <p style="font-size:.92rem;color:var(--muted)">Questions? Call or text <a href="tel:{{TEL}}">{{PHONE}}</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head center" style="text-align:center"><span class="eyebrow">Membership</span><h2>Common questions</h2></div>
+    {{FAQ}}
+  </div>
+</section>

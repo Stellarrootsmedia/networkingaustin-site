@@ -1,0 +1,24 @@
+# Networking Austin
+
+> Networking Austin is a relationship-based business networking and referral group in Austin, Texas, meeting since 1988. Members are business owners and professionals who meet every Thursday morning for breakfast to build personal trust and exchange referrals. Motto: people before business.
+
+## Key facts
+- Meets: every Thursday, 7:00–8:30 am
+- Where: Chez Zee American Bistro, 5406 Balcones Dr, Austin, TX 78731
+- Founded: 1988
+- Founder / owner: Jim McCullick
+- Phone: 512-589-1229
+- Email: jim@networkingaustin.com
+- Members report $417M+ in total referred business to date (figure reported by Networking Austin)
+- Guests are welcome every week. Breakfast tickets are reserved on Eventbrite: https://www.eventbrite.com/o/networking-austin-77614695183
+- Member directory: https://networkingaustin.peopleshowcase.com/showcase/
+
+## How it works
+Each meeting includes breakfast and open networking, a 30–60 second introduction from every member and guest, and periodically a 10–15 minute featured presentation from one member. Members sign an annual agreement with attendance expectations (70% over any three months, substitutes allowed), a code of ethics, and commitments to invite guests and hold one-on-ones.
+
+## Pages
+- [Home](https://networkingaustin.com/): overview, meeting format, FAQ, contact
+- [Be a Guest](https://networkingaustin.com/be-a-guest/): RSVP, then reserve breakfast on Eventbrite
+- [Join](https://networkingaustin.com/join/): online membership application and agreement, secure payment through Stripe
+- [Start Your Own Group](https://networkingaustin.com/start-a-group/): interest form for people who want to open their own group using the Networking Austin format
+- [Blog](https://networkingaustin.com/blog/): networking tips for Austin entrepreneurs and business owners

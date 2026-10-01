@@ -1,0 +1,62 @@
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Be a Guest</nav>
+    <span class="eyebrow">Guests welcome every Thursday</span>
+    <h1>Be our guest at breakfast</h1>
+    <p class="lede">Shake hands with some of Austin's most successful entrepreneurs and professionals, introduce yourself to the whole room, and enjoy a hot buffet breakfast. We can't wait to meet you.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap form-shell">
+    <div>
+      <h2 style="font-size:clamp(1.5rem,2.4vw,1.9rem)">Two quick steps</h2>
+      <ul class="aside-list">
+        <li><span class="ico">{{icon:people}}</span><div><b>1. Tell us you're coming</b><span>So we can greet you by name and seat you with members you'll want to meet.</span></div></li>
+        <li><span class="ico">{{icon:ticket}}</span><div><b>2. Reserve breakfast on Eventbrite</b><span>Your ticket holds your seat and covers the buffet.</span></div></li>
+      </ul>
+      <hr style="border:0;border-top:1px solid var(--line);margin:32px 0">
+      <ul class="aside-list" style="margin-top:0">
+        <li><span class="ico">{{icon:clock}}</span><div><b>Thursdays, 7:00–8:30 am</b><span>Arrive a few minutes early to get breakfast and meet people.</span></div></li>
+        <li><span class="ico">{{icon:pin}}</span><div><b>Chez Zee American Bistro</b><span>5406 Balcones Dr, Austin, TX 78731</span></div></li>
+        <li><span class="ico">{{icon:coffee}}</span><div><b>Bring business cards</b><span>And a 30–60 second intro: who you are, what you do, and who's a great referral for you.</span></div></li>
+      </ul>
+      <iframe class="map" title="Map to Chez Zee American Bistro" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Chez+Zee+American+Bistro,+5406+Balcones+Dr,+Austin,+TX+78731&amp;output=embed"></iframe>
+    </div>
+
+    <div>
+      <form class="form-card" data-na-form="guest" novalidate>
+        <span class="pill">Step 1 of 2</span>
+        <h2>Guest RSVP</h2>
+        <div class="fields">
+          <div class="field"><label for="g-name">Full name</label><input id="g-name" name="Name" autocomplete="name" required placeholder="Jane Smith"><span class="err"></span></div>
+          <div class="field"><label for="g-biz">Business name</label><input id="g-biz" name="Business" autocomplete="organization" required placeholder="Smith &amp; Co."><span class="err"></span></div>
+          <div class="field"><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com"><span class="err"></span></div>
+          <div class="field"><label for="g-phone">Mobile phone</label><input id="g-phone" name="Phone" type="tel" autocomplete="tel" required placeholder="512-555-0123"><span class="err"></span></div>
+          <div class="field"><label for="g-date">Which Thursday?</label><select id="g-date" name="Visit_date" required data-thursdays></select><span class="err"></span></div>
+          <div class="field"><label for="g-ref">Invited by <span class="opt">(optional)</span></label><input id="g-ref" name="Invited_by" placeholder="Member name, or how you found us"><span class="err"></span></div>
+          <div class="field full"><label for="g-about">What do you do, and who's a great referral for you?</label><textarea id="g-about" name="About" maxlength="600" required placeholder="I help small businesses with… My ideal client is…"></textarea><span class="hint">A sentence or two is perfect.</span><span class="err"></span></div>
+          <div class="hp" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off"></div>
+        </div>
+        <div class="form-foot"><small>Next: reserve your seat on Eventbrite.</small><button class="btn btn-primary" type="submit">Continue →</button></div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <div class="form-card success" id="guest-done" tabindex="-1" hidden>
+        <div class="tick">{{icon:check}}</div>
+        <span class="pill ok">Step 2 of 2</span>
+        <h2>Thanks, <span data-guest-name>there</span>! One last step.</h2>
+        <p>We've got you down for <strong data-guest-date>Thursday</strong>. <span data-guest-eb-note></span></p>
+        <div class="btn-row" style="justify-content:center;margin-top:18px"><a class="btn btn-primary" data-guest-eb href="{{EVENTBRITE}}" rel="noopener">Reserve breakfast on Eventbrite →</a></div>
+        <p style="margin-top:22px;font-size:.92rem;color:var(--muted)">Questions? Call or text Jim at <a href="tel:{{TEL}}">{{PHONE}}</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head center" style="text-align:center"><span class="eyebrow">Before you visit</span><h2>Guest FAQ</h2></div>
+    {{FAQ}}
+  </div>
+</section>
